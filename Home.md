@@ -1,4 +1,4 @@
-# Droop
+# Droop Project Proposal
 ### Team Members: Daniel Ochoa, Steven Roach
 ### Team Name: Droop 
 ### Website Name: Droop 
@@ -25,7 +25,7 @@ Both members of the team will be expected to contribute to all aspects of the we
 ##### 4/3
 Preliminary stories and wireframes completed individually and brought together as a group for discussion
 ##### 4/6
-Layout finalized and digital markup created for the web application.
+Layout finalized and digital markup created for the web application. The name for the website will be finalized.
 ##### 4/10
 Basic Drawing prompts are created using paintings and pictures as inspiration. 
 ##### 4/13
