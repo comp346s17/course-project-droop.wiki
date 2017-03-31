@@ -20,5 +20,14 @@ In regards to the gallery, all of the images will be pulled from the database an
 
 Both members of the team will be expected to contribute to all aspects of the web application from design to front-end to backend. However in terms of areas of focus, Danny will lead the front-end aspects of the web application, Steven will lead the backend architechture, and both of members will make design decisions across all aspects of the application.
 
-### Development Plan
+### Development Plan:
 
+4/3 - Preliminary stories and wireframes completed individually and brought together as a group for discussion
+4/6 - Layout finalized and digital markup created for the web application.
+4/20 - The client-side implementation is completed. Meaning the HTML5 canvas and drawing tools are functioning and the canvas is submittable. A page dedicated to the gallery is available and able to pull images from a database if one exists. 
+4/27 - The server-side implementation is completed. At this point, given a collection of canvas images the applications gallery can be filled and users are contributed to semi-completed works of art.
+5/4 - Final bugs have been ironed out and quality of life features have been added.
+
+### Requested Support:
+
+This team would like some advice regarding how best to store images completed by the users. Is their a specific database system that does this better than others, is their a specific form of data compression that might be best for this type of editing and re-saving?
