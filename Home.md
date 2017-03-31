@@ -21,13 +21,20 @@ Both members of the team will be expected to contribute to all aspects of the we
 
 ### Development Plan:
 
-##### 4/3 - Preliminary stories and wireframes completed individually and brought together as a group for discussion
-##### 4/6 - Layout finalized and digital markup created for the web application.
-##### 4/10 - Basic Drawing prompts are created using paintings and pictures as inspiration. 
-##### 4/13 - Basic Drawing tools are created using the HTML5 canvas. Basic HTML templates and routes are created.  
-##### 4/20 - The client-side implementation is completed. Meaning the HTML5 canvas and drawing tools are functioning and the canvas is submittable. A page dedicated to the gallery is available and able to pull images from a database if one exists. 
-##### 4/27 - The server-side implementation is completed. Users are prompted with an item to draw. Users can submit their drawings. Users can view completed drawings in the gallery. 
-##### 5/4 - Final bugs have been ironed out and quality of life features have been added.
+##### 4/3
+Preliminary stories and wireframes completed individually and brought together as a group for discussion
+##### 4/6
+Layout finalized and digital markup created for the web application.
+##### 4/10
+Basic Drawing prompts are created using paintings and pictures as inspiration. 
+##### 4/13
+Basic Drawing tools are created using the HTML5 canvas. Basic HTML templates and routes are created.  
+##### 4/20
+The client-side implementation is completed. Meaning the HTML5 canvas and drawing tools are functioning and the canvas is submittable. A page dedicated to the gallery is available and able to pull images from a database if one exists. 
+##### 4/27
+The server-side implementation is completed. Users are prompted with an item to draw. Users can submit their drawings. Users can view completed drawings in the gallery. 
+##### 5/4
+Final bugs have been ironed out and quality of life features have been added.
 
 ### Requested Support:
 
