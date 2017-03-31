@@ -4,7 +4,7 @@
 
 ### Description: 
 
-The goal of this web application is to provide a fun and entertaining means for users to collaboratively create art. Users will navigate to the webpage and will be prompted with a canvas and a few words describing what they should draw. The canvas may be initially blank, or contain drawings crated by other users. When finished, the user will submit their work. Later on, a new user may be prompted with the drawing recently submitted by the previous user. This new user will be asked to add another element to the canvas and submit their work when they are done. After a series of contributions have been made to this drawing, it will be submitted into a gallery for all users of this web application to view. The basic idea for the collaborative drawing is that each drawing will have a theme. For example "summer day at the beach". Then each prompt will encourage the user to draw a specific element or collection of elements to the screen until a predetermined point when the drawing will considered finished and added to the gallery. 
+The goal of this web application is to provide a fun and entertaining means for users to collaboratively create art. Users will navigate to the webpage and will be prompted with a canvas and a few words describing what they should draw. The canvas may be initially blank, or contain drawings crated by other users. When finished, the user will submit their work. Later on, a new user may be prompted with the drawing recently submitted by the previous user. This new user will be asked to add another element to the canvas and submit their work when they are done. After a series of contributions have been made to this drawing, it will be submitted into a gallery for all users of this web application to view. The basic idea for the collaborative drawing is that each drawing will have a theme. For example "summer day at the beach". Then each prompt will encourage the user to draw a specific element or collection of elements to the screen until a predetermined point when the drawing will be considered finished and added to the gallery. As an example, the prompts for the beach drawing (in this order) could be water, sand, sunshine, surfer, palm tree, lifeguard, and sunbathers. 
 
 This functionality lends itself to a certain structure for this web application. The website will have two pages, one consisting mainly of a canvas for the users to draw on and another consisting of completed pieces of artwork by others in the community. The completed works of art will be separated by the "prompt" or "scene" that they are depicting, allowing users to compare pieces of artwork that are on the same subject. 
 
@@ -23,10 +23,8 @@ Both members of the team will be expected to contribute to all aspects of the we
 
 4/3 - Preliminary stories and wireframes completed individually and brought together as a group for discussion
 4/6 - Layout finalized and digital markup created for the web application.
-4/10 - Drawing prompts are created using paintings and pictures as inspiration. 
-
+4/10 - Basic Drawing prompts are created using paintings and pictures as inspiration. 
 4/13 - Basic Drawing tools are created using the HTML5 canvas. Basic HTML templates and routes are created.  
-
 4/20 - The client-side implementation is completed. Meaning the HTML5 canvas and drawing tools are functioning and the canvas is submittable. A page dedicated to the gallery is available and able to pull images from a database if one exists. 
 4/27 - The server-side implementation is completed. Users are prompted with an item to draw. Users can submit their drawings. Users can view completed drawings in the gallery. 
 5/4 - Final bugs have been ironed out and quality of life features have been added.
