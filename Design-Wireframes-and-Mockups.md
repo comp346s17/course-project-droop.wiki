@@ -1,0 +1,1 @@
+Please view our wireframes and mockups in the code section of this repository. We had trouble uploading images to the Wiki section of the repository. 
